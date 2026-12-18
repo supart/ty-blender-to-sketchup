@@ -1,0 +1,4 @@
+interface:
+  display_name: "TY Blender to SketchUp"
+  short_description: "转换、排查并修复 Blender 到 SketchUp 的模型问题"
+  default_prompt: "Use $ty-blender-to-sketchup to convert this Blender model and verify the SketchUp geometry."

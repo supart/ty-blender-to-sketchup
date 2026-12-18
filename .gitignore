@@ -1,0 +1,26 @@
+# Local Python environment and caches
+**/.venv/
+**/__pycache__/
+*.py[cod]
+
+# User model inputs and generated conversion outputs
+*.blend
+*.blend1
+*.fbx
+*.glb
+*.gltf
+*.obj
+*.mtl
+*.skp
+*.report.txt
+*.manifest.json
+blender-path.txt
+
+# Temporary texture exports next to the converter scripts
+converter/map_*.png
+converter/map_*.jpg
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
