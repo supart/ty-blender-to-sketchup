@@ -1,6 +1,8 @@
 ---
 name: ty-blender-to-sketchup
 description: "将 Blender 建筑模型转换为 SketchUp，并诊断、修复和复核导出中的几何缺失。用户要求转换模型、检查 SU 与 Blender 不一致、查找丢失的楼板或构件、修复转换问题时使用。"
+metadata:
+  version: "0.1.0"
 ---
 
 # TY Blender to SketchUp
